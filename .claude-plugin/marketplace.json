@@ -4,7 +4,7 @@
     "name": "ReRime"
   },
   "metadata": {
-    "description": "Open Skills for building ReRime dictionaries and input-scheme tables with AI"
+    "description": "Open Skills for building ReRime dictionaries and input-scheme tables, and for bringing desktop Rime habits to ReRime, with AI"
   },
   "plugins": [
     {
@@ -12,6 +12,12 @@
       "source": "./plugins/rerime-dictionary",
       "description": "Turn your own word lists into a ReRime personal dictionary (.rerimedict), or a table typed by its own codes into a ReRime input scheme, and send it to iPhone by AirDrop.",
       "version": "1.2.0"
+    },
+    {
+      "name": "rerime-habits",
+      "source": "./plugins/rerime-habits",
+      "description": "Bring your typing habits from desktop Rime (Weasel, Squirrel, fcitx5-rime, ibus-rime) to ReRime on iPhone: learned words, own phrases and dictionaries in one .rerimehabits file.",
+      "version": "1.0.0"
     }
   ]
 }

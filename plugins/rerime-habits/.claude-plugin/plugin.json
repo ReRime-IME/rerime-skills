@@ -1,0 +1,21 @@
+{
+  "name": "rerime-habits",
+  "description": "Bring your typing habits from desktop Rime (Weasel, Squirrel, fcitx5-rime, ibus-rime) to ReRime on iPhone: learned words, own phrases and dictionaries in one .rerimehabits file.",
+  "version": "1.0.0",
+  "author": {
+    "name": "ReRime"
+  },
+  "homepage": "https://github.com/ReRime-IME/rerime-skills",
+  "repository": "https://github.com/ReRime-IME/rerime-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "rerime",
+    "rime",
+    "weasel",
+    "squirrel",
+    "fcitx5",
+    "ibus",
+    "userdb",
+    "migration"
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rerime.com/schemas/rerime-habits/manifest-v1.schema.json",
+  "title": "ReRime habits file manifest, format version 1",
+  "description": "manifest.json, the first member of a *.rerimehabits ZIP (ADR 0036 decision 2). Format note: docs/architecture/rerime-habits-format.md. The schema is closed: a new field or value is a new format_version.",
+  "type": "object",
+  "required": ["format", "format_version", "producer", "created", "installations", "files"],
+  "additionalProperties": false,
+  "properties": {
+    "format": {"const": "rerime-habits"},
+    "format_version": {"const": 1},
+    "producer": {
+      "type": "object",
+      "required": ["name", "version"],
+      "additionalProperties": false,
+      "properties": {
+        "name": {"type": "string", "minLength": 1, "maxLength": 64},
+        "version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"}
+      }
+    },
+    "created": {"$ref": "#/$defs/utcTime"},
+    "installations": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 16,
+      "items": {"$ref": "#/$defs/installation"}
+    },
+    "files": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 512,
+      "items": {"$ref": "#/$defs/file"}
+    }
+  },
+  "$defs": {
+    "utcTime": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+    },
+    "installationId": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+    },
+    "rimeName": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_][A-Za-z0-9_.-]{0,63}$"
+    },
+    "installation": {
+      "type": "object",
+      "required": ["installation_id", "front_end", "distribution", "rime_version", "synced_at", "schemas"],
+      "additionalProperties": false,
+      "properties": {
+        "installation_id": {"$ref": "#/$defs/installationId"},
+        "front_end": {"enum": ["weasel", "squirrel", "fcitx5-rime", "ibus-rime", "other"]},
+        "distribution": {
+          "type": "object",
+          "required": ["name", "code_name", "version"],
+          "additionalProperties": false,
+          "properties": {
+            "name": {"type": "string", "minLength": 1, "maxLength": 64},
+            "code_name": {"type": "string", "minLength": 1, "maxLength": 64},
+            "version": {"type": "string", "minLength": 1, "maxLength": 32}
+          }
+        },
+        "rime_version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+(\\.[0-9]+)?$"},
+        "synced_at": {"$ref": "#/$defs/utcTime"},
+        "schemas": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 64,
+          "items": {"$ref": "#/$defs/schema"}
+        }
+      }
+    },
+    "schema": {
+      "type": "object",
+      "required": ["schema_id", "name", "translators", "phrase_tables", "speller", "traditional"],
+      "additionalProperties": false,
+      "properties": {
+        "schema_id": {"$ref": "#/$defs/rimeName"},
+        "name": {"type": "string", "minLength": 1, "maxLength": 64},
+        "translators": {
+          "type": "array",
+          "maxItems": 16,
+          "items": {
+            "type": "object",
+            "required": ["type", "dictionary", "user_dictionary"],
+            "additionalProperties": false,
+            "properties": {
+              "type": {"enum": ["script_translator", "table_translator", "other"]},
+              "dictionary": {"$ref": "#/$defs/rimeName"},
+              "user_dictionary": {"type": ["string", "null"], "pattern": "^[A-Za-z0-9_][A-Za-z0-9_.-]{0,63}$"}
+            }
+          }
+        },
+        "phrase_tables": {
+          "type": "array",
+          "maxItems": 16,
+          "uniqueItems": true,
+          "items": {"$ref": "#/$defs/rimeName"}
+        },
+        "speller": {
+          "type": "object",
+          "required": ["kind", "double_pinyin", "fuzzy_pairs"],
+          "additionalProperties": false,
+          "properties": {
+            "kind": {"enum": ["full-pinyin", "double-pinyin", "shape", "english", "other"]},
+            "double_pinyin": {"enum": [null, "xiaohe", "ziranma", "microsoft", "sogou", "abc", "ziguang", "jiajia", "other"]},
+            "fuzzy_pairs": {
+              "type": "array",
+              "maxItems": 32,
+              "uniqueItems": true,
+              "items": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 2,
+                "items": {"type": "string", "pattern": "^[a-z]{1,4}$"}
+              }
+            }
+          }
+        },
+        "traditional": {"type": "boolean"}
+      }
+    },
+    "file": {
+      "type": "object",
+      "required": ["path", "role", "installation_id", "name", "size", "sha256"],
+      "additionalProperties": false,
+      "properties": {
+        "path": {"type": "string", "pattern": "^(userdb/[^/\\\\]+\\.userdb\\.txt|phrases/[^/\\\\]+\\.txt|dicts/[^/\\\\]+\\.dict\\.yaml)$", "maxLength": 160},
+        "role": {"enum": ["userdb", "phrases", "dictionary"]},
+        "installation_id": {"$ref": "#/$defs/installationId"},
+        "name": {"$ref": "#/$defs/rimeName"},
+        "size": {"type": "integer", "minimum": 0, "maximum": 33554432},
+        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "origin": {"enum": ["user", "unrecognised"]}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"role": {"const": "userdb"}}},
+          "then": {"properties": {"path": {"pattern": "^userdb/"}}, "not": {"required": ["origin"]}}
+        },
+        {
+          "if": {"properties": {"role": {"const": "phrases"}}},
+          "then": {"properties": {"path": {"pattern": "^phrases/"}}, "required": ["origin"]}
+        },
+        {
+          "if": {"properties": {"role": {"const": "dictionary"}}},
+          "then": {"properties": {"path": {"pattern": "^dicts/"}}, "required": ["origin"]}
+        }
+      ]
+    }
+  }
+}

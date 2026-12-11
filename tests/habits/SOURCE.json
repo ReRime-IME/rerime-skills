@@ -1,0 +1,28 @@
+{
+ "repository": "ReRime-IME/re_rime",
+ "commit": "1a668a632a22895e86817d0dff202961a8b1bb6c",
+ "note": "Copied by tests/habits/copy_from_rerime.py; do not edit by hand.",
+ "files": {
+  "expected.json": "b02bf1195595663c4b2b10d30469926f969585e0dbed22026f8cb97eff6c695b",
+  "habits-future-version.rerimehabits": "7baa68a0af3c52fbd4e0b75d18b3f7cb04d5a71857d349f77032cba56e7e0107",
+  "habits-sample.rerimehabits": "b6919323633d963e51884ab613d347c0daf34ffc334b971fda3be0e6b90a1e1f",
+  "manifests/invalid-dictionary-without-origin.json": "d85126a9e1ebdad693c4adae24433c36fdbed9b19b1ec32e24b2a82dd89a8051",
+  "manifests/invalid-file-too-large.json": "cc6ed6486fa7cbf1aeb0c6048a3b040409a0c767d5dda2088032356ecf2d66aa",
+  "manifests/invalid-format-version-2.json": "aba3f5aaadd7b6190e16feb8d9ca5e28b71b697cd06457472b89d789af10e08b",
+  "manifests/invalid-front-end.json": "84c72c18034f57942deb4838b8c107a6f06c4f196145e207d4288f4eeead8020",
+  "manifests/invalid-missing-sha256.json": "2a723ec0a31efd5b5b629a5524d340d522de44313a8a81147c0d3052533b50a3",
+  "manifests/invalid-path-escape.json": "f1ce3ca0d6b8f648d603690bacf38c5ea6c0033709ac3fc10a9048d5d0e17976",
+  "manifests/invalid-unknown-field.json": "2563acb19e109f93e20b30ebc8c8729b212c221e14e09b8c6a3478023e82d712",
+  "manifests/invalid-userdb-with-origin.json": "9a314b7a1fb1b6bbd29139df3f18e5c934ef4e92313a99cb24540d6f09ff296f",
+  "manifests/sample.json": "b361ff3c7e34e75c62bc5869890a485b47327a8c967448dee0d983b098dc2a9b",
+  "rerime-habits-manifest-v1.schema.json": "1145cf9fa08dbe3fdc1a5c24c107823bb2bcff3bcd994bdbd058bd7ab43143d8",
+  "snapshots/luna-pinyin.userdb.txt": "5dd3c95eae870dafb57846fa700d97eca34b50cc7dc3892f62029e22e3d696a4",
+  "snapshots/melt-eng.userdb.txt": "56f0f76a9c45da68c5ccb1be809cffd88272a06ca62120c4bcd1125818d99d51",
+  "snapshots/rime-ice-export.txt": "caf8075f2572f359271b8700cb58b7a1871629b9e697fef658112d5fd0c527fa",
+  "snapshots/rime-ice.userdb.txt": "f26aba57535e3edd3ed8f82ca9ef7e9c37cb0ff5d3cc98aab156f1e8b8bdd0e8",
+  "snapshots/terra-pinyin.userdb.txt": "5e11bb3cc94a5e93957a4252d6e19502549c15a74510dcc5a0707cb0d9c9c87a",
+  "snapshots/wanxiang-pro.userdb.txt": "9d0c9c42babe316d1fe1d3636a91e4b4499da75aee196e89261122052db4fb70",
+  "snapshots/wubi86.userdb.txt": "b0562070df5b0e7f25b750963f65558239d39491510f622e8e7748e67882c4fb",
+  "sync-two-installations.zip": "0c194904d0c0cf26da50d860b38119bafdd7e33c4fa182fd03b031e77b698a91"
+ }
+}

@@ -1,0 +1,21 @@
+# Rime user dictionary
+#@/db_name	wubi86
+#@/db_type	userdb
+#@/rime_version	1.12.0
+#@/tick	6620
+#@/user_id	e4a9d7c3-1b26-4f50-8e3d-6a0c9b2f7d48
+cis 		c=2 d=1.7801 t=3582
+dua 	好的	c=-2 d=1.8926 t=3385
+fjm 	代码	c=5 d=4.6797 t=3581
+juvd 	地铁站	c=5 d=4.7499 t=6129
+kmvd 	今天下午三点开会	c=1 d=0.9956 t=4152
+kwd 	绿色	c=1 d=0.5954 t=3486
+mhq 	中国	c=5 d=3.4449 t=4787
+ovt 	电脑	c=2 d=1.9838 t=5621
+pty 	女儿	c=5 d=3.6384 t=4363
+qcb 	周末	c=1 d=0.4548 t=5844
+sco 	项目	c=1 d=0.9994 t=4199
+ssv 	我们	c=2 d=1.6365 t=5665
+ysj 	银行	c=5 d=3.4799 t=3353
+ytf 	开会	c=2 d=0.9703 t=4230
+ywvm 	早上好	c=1 d=0.6777 t=4020

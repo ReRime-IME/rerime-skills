@@ -1,0 +1,12 @@
+# Rime user dictionary export
+#@/db_name	rime_ice
+#@/db_type	userdb
+#@/rime_version	1.11.2
+#@/tick	48210
+#@/user_id	7c1e0b52-4f3a-4d8e-9a61-2b5d8c0f3e17
+你好	ni hao	2
+我们	wo men	2
+今天	jin tian	2
+明天	ming tian	2
+天气	tian qi	2
+中国	zhong guo	2

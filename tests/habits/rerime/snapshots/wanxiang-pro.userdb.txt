@@ -1,0 +1,38 @@
+# Rime user dictionary
+#@/db_name	wanxiang_pro
+#@/db_type	userdb
+#@/rime_version	1.12.0
+#@/tick	30877
+#@/user_id	e4a9d7c3-1b26-4f50-8e3d-6a0c9b2f7d48
+běi;bg jīng;ua 	北京	c=-3 d=0.8655 t=15659
+chī;su fàn;pr 	吃饭	c=1 d=0.6248 t=27636
+dài;ok mǎ;jp 	代码	c=15 d=13.6113 t=26530
+dì;hh tiě;nt zhàn;pq 	地铁站	c=1 d=0.2169 t=18369
+huì;nf yì;ti shì;nb 	会议室	c=4 d=1.6423 t=30301
+hǎo;oz de;ii 	好的	c=2 d=1.3355 t=26059
+jīn;tt tiān;vk 	今天	c=2 d=0.8948 t=25312
+jīn;tt tiān;vk xià;tl wǔ;jw sān;in diǎn;in kāi;fa huì;nf 	今天下午三点开会	c=1 d=0.9162 t=28464
+kuài;os dx;fx 	快递	c=3 d=2.9002 t=27098
+kā;gt fēi;gb 	咖啡	c=37 d=11.4912 t=26984
+kāi;fa huì;nf 	开会	c=-1 d=0.3755 t=24998
+lǚ;tx xíng;yr 	旅行	c=2 d=0.7146 t=29058
+lǜ;cx sè;rc 	绿色	c=2 d=0.8007 t=16947
+má;xv fan;ms 	电脑	c=2 d=1.486 t=20995
+míng;ld tiān;vk zǎo;xr shàng;ln bā;ss diǎn;in jiàn;vp 	明天早上八点见	c=3 d=2.3317 t=19290
+nǐ;er hǎo;oz 	你好	c=1 d=0.7714 t=26969
+nǚ;ky er;ef 	女儿	c=6 d=5.9212 t=16675
+péng;zm you;jq 	朋友	c=6 d=2.6809 t=23449
+shuì;sb jiào;px 	睡觉	c=4 d=1.64 t=21173
+shēng;pq pì;dj 	生	c=4 d=3.884 t=28142
+shēng;pq rì;dh kuài;os lè;bf 	生日快乐	c=2 d=0.7157 t=21927
+tiān;vk qì;cq 	天气	c=3 d=1.1189 t=27885
+wǎn;zx ān;pj 	晚安	c=15 d=4.1285 t=27488
+wǒ;bl zài;sm lù;jr shàng;ln mǎ;gq shàng;ln dào;zh 	我在路上马上到	c=1 d=0.7478 t=20784
+xiàng;vw mù;zi 	项目	c=1 d=0.4047 t=29593
+xiè;ig xie;ig 	谢谢	c=15 d=7.1818 t=19878
+xué;ib xí;em 	学习	c=2 d=1.1837 t=28303
+yín;zz háng;yr 	银行	c=2 d=1.1836 t=25374
+zhōng;jz guó;bi 	中国	c=4 d=2.1169 t=30482
+zhōu;oh mò;zl yì;dl qǐ;lk chī;su fàn;pr 	周末一起吃饭	c=1 d=0.2691 t=27354
+zì;mg 		c=2 d=0.5357 t=15587
+zǎo;xr shàng;ln hǎo;oz 	早上好	c=2 d=0.6763 t=21866

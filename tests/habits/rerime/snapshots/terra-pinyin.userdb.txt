@@ -1,0 +1,38 @@
+# Rime user dictionary
+#@/db_name	terra_pinyin
+#@/db_type	userdb
+#@/rime_version	1.12.0
+#@/tick	15402
+#@/user_id	e4a9d7c3-1b26-4f50-8e3d-6a0c9b2f7d48
+chong2 xin1 	重新	c=37 d=15.3677 t=7964
+dai4 ma3 	代码	c=3 d=0.9988 t=10545
+di4 tie3 zhan4 	地铁站	c=6 d=5.6643 t=12430
+dian4 nao3 	电脑	c=3 d=1.6868 t=11748
+hao3 de5 	好的	c=4 d=2.836 t=8478
+hui4 yi4 shi4 	会议室	c=1 d=0.2988 t=13686
+jin1 tian1 xia4 wu3 san1 dian3 kai1 hui4 	今天下午三点开会	c=1 d=0.5681 t=13594
+ka1 fei1 	咖啡	c=-3 d=1.6078 t=14696
+kuai4 dx5 	快递	c=3 d=0.73 t=14318
+lv4 se4 	绿色	c=4 d=3.5077 t=14767
+ma2 fan5 	电脑	c=2 d=0.5623 t=8232
+mei2 wen4 ti2 	没问题	c=3 d=0.8645 t=9981
+ming2 tian1 zao3 shang4 ba1 dian3 jian4 	明天早上八点见	c=3 d=0.721 t=11727
+ni3 hao3 	你好	c=6 d=2.5149 t=10153
+peng2 you5 	朋友	c=2 d=1.6926 t=14374
+shang4 hai3 	上海	c=6 d=3.0914 t=8723
+sheng1 pi4 	生	c=4 d=3.9263 t=9474
+sheng1 ri4 kuai4 le4 	生日快乐	c=4 d=3.0594 t=12302
+shi2 jian1 	时间	c=9 d=8.9161 t=9003
+shou3 ji1 	手机	c=4 d=3.5196 t=12210
+shu1 ru4 fa3 	输入法	c=6 d=4.2298 t=9138
+shui4 jiao4 	睡觉	c=3 d=2.694 t=14066
+tian1 qi4 	天气	c=2 d=0.416 t=7747
+wai4 mai4 	外卖	c=3 d=2.5052 t=8968
+wan3 an1 	晚安	c=-1 d=0.5282 t=12490
+wo3 men5 	我们	c=1 d=0.6955 t=9880
+wo3 zai4 lu4 shang4 ma3 shang4 dao4 	我在路上马上到	c=1 d=0.37 t=9590
+xia4 ban1 	下班	c=4 d=1.0935 t=12705
+yin1 yue4 	音乐	c=3 d=1.1786 t=12464
+zhang3 da4 	长大	c=15 d=8.0198 t=13663
+zhou1 mo4 yi4 qi3 chi1 fan4 	周末一起吃饭	c=1 d=0.2237 t=10027
+zi4 		c=2 d=0.8 t=9437

@@ -1,0 +1,18 @@
+# Rime user dictionary
+#@/db_name	melt_eng
+#@/db_type	userdb
+#@/rime_version	1.11.2
+#@/tick	2214
+#@/user_id	7c1e0b52-4f3a-4d8e-9a61-2b5d8c0f3e17
+coffee 	coffee	c=2 d=0.4499 t=2197
+deadline 	deadline	c=8 d=6.9674 t=1727
+github 	GitHub	c=1 d=0.606 t=1138
+hello 	hello	c=2 d=0.774 t=1684
+iphone 	iPhone	c=2 d=1.4537 t=1788
+meeting 	meeting	c=1 d=0.94 t=1581
+okay 	okay	c=8 d=4.6121 t=1763
+rerime 	rerime	c=-1 d=0.2932 t=1372
+schedule 	schedule	c=8 d=3.2212 t=1555
+thanks 	thanks	c=1 d=0.6081 t=2150
+tomorrow 	tomorrow	c=1 d=0.6138 t=2044
+weekend 	weekend	c=3 d=2.5084 t=1451
