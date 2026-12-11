@@ -1,0 +1,38 @@
+# Rime user dictionary
+#@/db_name	luna_pinyin
+#@/db_type	userdb
+#@/rime_version	1.12.0
+#@/tick	9133
+#@/user_id	e4a9d7c3-1b26-4f50-8e3d-6a0c9b2f7d48
+bei jing 	北京	c=6 d=1.87 t=5704
+ce shi 	测试	c=9 d=8.8258 t=4724
+chong xin 	重新	c=1 d=0.6306 t=8735
+gong zuo 	工作	c=6 d=1.6612 t=4825
+he he 	呵呵	c=4 d=2.4124 t=7513
+jin tian 	今天	c=15 d=7.6484 t=5943
+jin tian xia wu san dian kai hui 	今天下午三点开会	c=1 d=0.9989 t=7043
+kuai di 	快递	c=4 d=1.8867 t=5010
+kuai dx 	快递	c=3 d=1.809 t=5756
+lv xing 	旅行	c=2 d=1.6391 t=7235
+ma fan 	电脑	c=2 d=0.8229 t=7705
+ming tian 	明天	c=6 d=5.6351 t=5067
+ming tian zao shang ba dian jian 	明天早上八点见	c=3 d=1.7673 t=5534
+ni hao 	你好	c=6 d=3.2147 t=9127
+nv er 	女儿	c=6 d=5.3255 t=5015
+peng you 	朋友	c=9 d=7.2947 t=6070
+shang hai 	上海	c=3 d=2.9605 t=8020
+sheng pi 	生	c=4 d=1.7703 t=9133
+sheng ri kuai le 	生日快乐	c=1 d=0.2686 t=7923
+shu ru fa 	输入法	c=-3 d=1.9899 t=8398
+shui jiao 	睡觉	c=3 d=2.3326 t=5199
+wai mai 	外卖	c=9 d=6.1547 t=7571
+wen dang 	文档	c=2 d=0.995 t=8066
+wo men 	我们	c=2 d=1.4622 t=9015
+wo zai lu shang ma shang dao 	我在路上马上到	c=1 d=0.715 t=7210
+xia ban 	下班	c=-1 d=0.9604 t=8310
+xiang mu 	项目	c=1 d=0.6587 t=9002
+xue xi 	学习	c=6 d=4.1011 t=8053
+yin hang 	银行	c=1 d=0.8233 t=7799
+zao shang hao 	早上好	c=4 d=1.3422 t=7695
+zhou mo yi qi chi fan 	周末一起吃饭	c=1 d=0.2544 t=8231
+zi 		c=2 d=0.5701 t=7754

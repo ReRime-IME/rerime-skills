@@ -1,0 +1,1350 @@
+{
+ "schema": "rerime.desktop-habits-fixtures",
+ "version": 1,
+ "task": "IME-805 (IME-740 T1)",
+ "reasons": {
+  "order": [
+   "deleted",
+   "one-off-long",
+   "glyph-refused",
+   "unlaid-out"
+  ],
+  "deleted": "c < 0 (deleted on the desktop); reader filter",
+  "one-off-long": "c == 1 and the text has 7 or more characters; reader filter",
+  "glyph-refused": "IOSRenderedTextPolicy refuses the text (private-use characters); reader filter",
+  "unlaid-out": "no Wanxiang reading for the text with those syllables, whole word or per character; conversion"
+ },
+ "wanxiang_key": "toned Wanxiang key (no trailing space) for kept rows whose text the Wanxiang 20260905-6 main table holds with that reading; null where conversion lays the text out per character or the destination is not wanxiang",
+ "files": {
+  "snapshots/rime-ice.userdb.txt": {
+   "kind": "snapshot",
+   "db_name": "rime_ice",
+   "family": "toneless",
+   "destination": "wanxiang",
+   "tick": 48210,
+   "user_id": "7c1e0b52-4f3a-4d8e-9a61-2b5d8c0f3e17",
+   "rows": 32,
+   "counts": {
+    "kept": 24,
+    "deleted": 2,
+    "one-off-long": 2,
+    "glyph-refused": 2,
+    "unlaid-out": 2
+   },
+   "rows_detail": [
+    {
+     "key": "bei jing",
+     "text": "北京",
+     "c": 37,
+     "reason": "kept",
+     "wanxiang_key": "běi jīng"
+    },
+    {
+     "key": "dai ma",
+     "text": "代码",
+     "c": 2,
+     "reason": "kept",
+     "wanxiang_key": "dài mǎ"
+    },
+    {
+     "key": "di tie zhan",
+     "text": "地铁站",
+     "c": 3,
+     "reason": "kept",
+     "wanxiang_key": "dì tiě zhàn"
+    },
+    {
+     "key": "dian nao",
+     "text": "电脑",
+     "c": 4,
+     "reason": "kept",
+     "wanxiang_key": "diàn nǎo"
+    },
+    {
+     "key": "hao de",
+     "text": "好的",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": "hǎo de"
+    },
+    {
+     "key": "he he",
+     "text": "呵呵",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": "hē hē"
+    },
+    {
+     "key": "hui yi shi",
+     "text": "会议室",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": "huì yì shì"
+    },
+    {
+     "key": "jin tian xia wu san dian kai hui",
+     "text": "今天下午三点开会",
+     "c": 1,
+     "reason": "one-off-long",
+     "wanxiang_key": null
+    },
+    {
+     "key": "ka fei",
+     "text": "咖啡",
+     "c": 9,
+     "reason": "kept",
+     "wanxiang_key": "kā fēi"
+    },
+    {
+     "key": "kai hui",
+     "text": "开会",
+     "c": 9,
+     "reason": "kept",
+     "wanxiang_key": "kāi huì"
+    },
+    {
+     "key": "kuai di",
+     "text": "快递",
+     "c": -3,
+     "reason": "deleted",
+     "wanxiang_key": null
+    },
+    {
+     "key": "kuai dx",
+     "text": "快递",
+     "c": 3,
+     "reason": "unlaid-out",
+     "wanxiang_key": null
+    },
+    {
+     "key": "lv se",
+     "text": "绿色",
+     "c": 2,
+     "reason": "kept",
+     "wanxiang_key": "lǜ sè"
+    },
+    {
+     "key": "lv xing",
+     "text": "旅行",
+     "c": 3,
+     "reason": "kept",
+     "wanxiang_key": "lǚ xíng"
+    },
+    {
+     "key": "lve wei",
+     "text": "略微",
+     "c": 6,
+     "reason": "kept",
+     "wanxiang_key": "lüè wēi"
+    },
+    {
+     "key": "ma fan",
+     "text": "电脑",
+     "c": 2,
+     "reason": "unlaid-out",
+     "wanxiang_key": null
+    },
+    {
+     "key": "ming tian zao shang ba dian jian",
+     "text": "明天早上八点见",
+     "c": 3,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "peng you",
+     "text": "朋友",
+     "c": 37,
+     "reason": "kept",
+     "wanxiang_key": "péng you"
+    },
+    {
+     "key": "sheng pi",
+     "text": "生",
+     "c": 4,
+     "reason": "glyph-refused",
+     "wanxiang_key": null
+    },
+    {
+     "key": "sheng ri kuai le",
+     "text": "生日快乐",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": "shēng rì kuài lè"
+    },
+    {
+     "key": "shu ru fa",
+     "text": "输入法",
+     "c": 6,
+     "reason": "kept",
+     "wanxiang_key": "shū rù fǎ"
+    },
+    {
+     "key": "shui jiao",
+     "text": "睡觉",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": "shuì jiào"
+    },
+    {
+     "key": "tian qi",
+     "text": "天气",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": "tiān qì"
+    },
+    {
+     "key": "wan an",
+     "text": "晚安",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": "wǎn ān"
+    },
+    {
+     "key": "wo men",
+     "text": "我们",
+     "c": 2,
+     "reason": "kept",
+     "wanxiang_key": "wǒ men"
+    },
+    {
+     "key": "wo zai lu shang ma shang dao",
+     "text": "我在路上马上到",
+     "c": 1,
+     "reason": "one-off-long",
+     "wanxiang_key": null
+    },
+    {
+     "key": "xia ban",
+     "text": "下班",
+     "c": 9,
+     "reason": "kept",
+     "wanxiang_key": "xià bān"
+    },
+    {
+     "key": "yin hang",
+     "text": "银行",
+     "c": -1,
+     "reason": "deleted",
+     "wanxiang_key": null
+    },
+    {
+     "key": "yin yue",
+     "text": "音乐",
+     "c": 4,
+     "reason": "kept",
+     "wanxiang_key": "yīn yuè"
+    },
+    {
+     "key": "zao shang hao",
+     "text": "早上好",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": "zǎo shàng hǎo"
+    },
+    {
+     "key": "zhou mo yi qi chi fan",
+     "text": "周末一起吃饭",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "zi",
+     "text": "",
+     "c": 2,
+     "reason": "glyph-refused",
+     "wanxiang_key": null
+    }
+   ]
+  },
+  "snapshots/luna-pinyin.userdb.txt": {
+   "kind": "snapshot",
+   "db_name": "luna_pinyin",
+   "family": "toneless",
+   "destination": "wanxiang",
+   "tick": 9133,
+   "user_id": "e4a9d7c3-1b26-4f50-8e3d-6a0c9b2f7d48",
+   "rows": 32,
+   "counts": {
+    "kept": 24,
+    "deleted": 2,
+    "one-off-long": 2,
+    "glyph-refused": 2,
+    "unlaid-out": 2
+   },
+   "rows_detail": [
+    {
+     "key": "bei jing",
+     "text": "北京",
+     "c": 6,
+     "reason": "kept",
+     "wanxiang_key": "běi jīng"
+    },
+    {
+     "key": "ce shi",
+     "text": "测试",
+     "c": 9,
+     "reason": "kept",
+     "wanxiang_key": "cè shì"
+    },
+    {
+     "key": "chong xin",
+     "text": "重新",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": "chóng xīn"
+    },
+    {
+     "key": "gong zuo",
+     "text": "工作",
+     "c": 6,
+     "reason": "kept",
+     "wanxiang_key": "gōng zuò"
+    },
+    {
+     "key": "he he",
+     "text": "呵呵",
+     "c": 4,
+     "reason": "kept",
+     "wanxiang_key": "hē hē"
+    },
+    {
+     "key": "jin tian",
+     "text": "今天",
+     "c": 15,
+     "reason": "kept",
+     "wanxiang_key": "jīn tiān"
+    },
+    {
+     "key": "jin tian xia wu san dian kai hui",
+     "text": "今天下午三点开会",
+     "c": 1,
+     "reason": "one-off-long",
+     "wanxiang_key": null
+    },
+    {
+     "key": "kuai di",
+     "text": "快递",
+     "c": 4,
+     "reason": "kept",
+     "wanxiang_key": "kuài dì"
+    },
+    {
+     "key": "kuai dx",
+     "text": "快递",
+     "c": 3,
+     "reason": "unlaid-out",
+     "wanxiang_key": null
+    },
+    {
+     "key": "lv xing",
+     "text": "旅行",
+     "c": 2,
+     "reason": "kept",
+     "wanxiang_key": "lǚ xíng"
+    },
+    {
+     "key": "ma fan",
+     "text": "电脑",
+     "c": 2,
+     "reason": "unlaid-out",
+     "wanxiang_key": null
+    },
+    {
+     "key": "ming tian",
+     "text": "明天",
+     "c": 6,
+     "reason": "kept",
+     "wanxiang_key": "míng tiān"
+    },
+    {
+     "key": "ming tian zao shang ba dian jian",
+     "text": "明天早上八点见",
+     "c": 3,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "ni hao",
+     "text": "你好",
+     "c": 6,
+     "reason": "kept",
+     "wanxiang_key": "nǐ hǎo"
+    },
+    {
+     "key": "nv er",
+     "text": "女儿",
+     "c": 6,
+     "reason": "kept",
+     "wanxiang_key": "nǚ er"
+    },
+    {
+     "key": "peng you",
+     "text": "朋友",
+     "c": 9,
+     "reason": "kept",
+     "wanxiang_key": "péng you"
+    },
+    {
+     "key": "shang hai",
+     "text": "上海",
+     "c": 3,
+     "reason": "kept",
+     "wanxiang_key": "shàng hǎi"
+    },
+    {
+     "key": "sheng pi",
+     "text": "生",
+     "c": 4,
+     "reason": "glyph-refused",
+     "wanxiang_key": null
+    },
+    {
+     "key": "sheng ri kuai le",
+     "text": "生日快乐",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": "shēng rì kuài lè"
+    },
+    {
+     "key": "shu ru fa",
+     "text": "输入法",
+     "c": -3,
+     "reason": "deleted",
+     "wanxiang_key": null
+    },
+    {
+     "key": "shui jiao",
+     "text": "睡觉",
+     "c": 3,
+     "reason": "kept",
+     "wanxiang_key": "shuì jiào"
+    },
+    {
+     "key": "wai mai",
+     "text": "外卖",
+     "c": 9,
+     "reason": "kept",
+     "wanxiang_key": "wài mài"
+    },
+    {
+     "key": "wen dang",
+     "text": "文档",
+     "c": 2,
+     "reason": "kept",
+     "wanxiang_key": "wén dàng"
+    },
+    {
+     "key": "wo men",
+     "text": "我们",
+     "c": 2,
+     "reason": "kept",
+     "wanxiang_key": "wǒ men"
+    },
+    {
+     "key": "wo zai lu shang ma shang dao",
+     "text": "我在路上马上到",
+     "c": 1,
+     "reason": "one-off-long",
+     "wanxiang_key": null
+    },
+    {
+     "key": "xia ban",
+     "text": "下班",
+     "c": -1,
+     "reason": "deleted",
+     "wanxiang_key": null
+    },
+    {
+     "key": "xiang mu",
+     "text": "项目",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": "xiàng mù"
+    },
+    {
+     "key": "xue xi",
+     "text": "学习",
+     "c": 6,
+     "reason": "kept",
+     "wanxiang_key": "xué xí"
+    },
+    {
+     "key": "yin hang",
+     "text": "银行",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": "yín háng"
+    },
+    {
+     "key": "zao shang hao",
+     "text": "早上好",
+     "c": 4,
+     "reason": "kept",
+     "wanxiang_key": "zǎo shàng hǎo"
+    },
+    {
+     "key": "zhou mo yi qi chi fan",
+     "text": "周末一起吃饭",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "zi",
+     "text": "",
+     "c": 2,
+     "reason": "glyph-refused",
+     "wanxiang_key": null
+    }
+   ]
+  },
+  "snapshots/terra-pinyin.userdb.txt": {
+   "kind": "snapshot",
+   "db_name": "terra_pinyin",
+   "family": "digit-toned",
+   "destination": "wanxiang",
+   "tick": 15402,
+   "user_id": "e4a9d7c3-1b26-4f50-8e3d-6a0c9b2f7d48",
+   "rows": 32,
+   "counts": {
+    "kept": 24,
+    "deleted": 2,
+    "one-off-long": 2,
+    "glyph-refused": 2,
+    "unlaid-out": 2
+   },
+   "rows_detail": [
+    {
+     "key": "chong2 xin1",
+     "text": "重新",
+     "c": 37,
+     "reason": "kept",
+     "wanxiang_key": "chóng xīn"
+    },
+    {
+     "key": "dai4 ma3",
+     "text": "代码",
+     "c": 3,
+     "reason": "kept",
+     "wanxiang_key": "dài mǎ"
+    },
+    {
+     "key": "di4 tie3 zhan4",
+     "text": "地铁站",
+     "c": 6,
+     "reason": "kept",
+     "wanxiang_key": "dì tiě zhàn"
+    },
+    {
+     "key": "dian4 nao3",
+     "text": "电脑",
+     "c": 3,
+     "reason": "kept",
+     "wanxiang_key": "diàn nǎo"
+    },
+    {
+     "key": "hao3 de5",
+     "text": "好的",
+     "c": 4,
+     "reason": "kept",
+     "wanxiang_key": "hǎo de"
+    },
+    {
+     "key": "hui4 yi4 shi4",
+     "text": "会议室",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": "huì yì shì"
+    },
+    {
+     "key": "jin1 tian1 xia4 wu3 san1 dian3 kai1 hui4",
+     "text": "今天下午三点开会",
+     "c": 1,
+     "reason": "one-off-long",
+     "wanxiang_key": null
+    },
+    {
+     "key": "ka1 fei1",
+     "text": "咖啡",
+     "c": -3,
+     "reason": "deleted",
+     "wanxiang_key": null
+    },
+    {
+     "key": "kuai4 dx5",
+     "text": "快递",
+     "c": 3,
+     "reason": "unlaid-out",
+     "wanxiang_key": null
+    },
+    {
+     "key": "lv4 se4",
+     "text": "绿色",
+     "c": 4,
+     "reason": "kept",
+     "wanxiang_key": "lǜ sè"
+    },
+    {
+     "key": "ma2 fan5",
+     "text": "电脑",
+     "c": 2,
+     "reason": "unlaid-out",
+     "wanxiang_key": null
+    },
+    {
+     "key": "mei2 wen4 ti2",
+     "text": "没问题",
+     "c": 3,
+     "reason": "kept",
+     "wanxiang_key": "méi wèn tí"
+    },
+    {
+     "key": "ming2 tian1 zao3 shang4 ba1 dian3 jian4",
+     "text": "明天早上八点见",
+     "c": 3,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "ni3 hao3",
+     "text": "你好",
+     "c": 6,
+     "reason": "kept",
+     "wanxiang_key": "nǐ hǎo"
+    },
+    {
+     "key": "peng2 you5",
+     "text": "朋友",
+     "c": 2,
+     "reason": "kept",
+     "wanxiang_key": "péng you"
+    },
+    {
+     "key": "shang4 hai3",
+     "text": "上海",
+     "c": 6,
+     "reason": "kept",
+     "wanxiang_key": "shàng hǎi"
+    },
+    {
+     "key": "sheng1 pi4",
+     "text": "生",
+     "c": 4,
+     "reason": "glyph-refused",
+     "wanxiang_key": null
+    },
+    {
+     "key": "sheng1 ri4 kuai4 le4",
+     "text": "生日快乐",
+     "c": 4,
+     "reason": "kept",
+     "wanxiang_key": "shēng rì kuài lè"
+    },
+    {
+     "key": "shi2 jian1",
+     "text": "时间",
+     "c": 9,
+     "reason": "kept",
+     "wanxiang_key": "shí jiān"
+    },
+    {
+     "key": "shou3 ji1",
+     "text": "手机",
+     "c": 4,
+     "reason": "kept",
+     "wanxiang_key": "shǒu jī"
+    },
+    {
+     "key": "shu1 ru4 fa3",
+     "text": "输入法",
+     "c": 6,
+     "reason": "kept",
+     "wanxiang_key": "shū rù fǎ"
+    },
+    {
+     "key": "shui4 jiao4",
+     "text": "睡觉",
+     "c": 3,
+     "reason": "kept",
+     "wanxiang_key": "shuì jiào"
+    },
+    {
+     "key": "tian1 qi4",
+     "text": "天气",
+     "c": 2,
+     "reason": "kept",
+     "wanxiang_key": "tiān qì"
+    },
+    {
+     "key": "wai4 mai4",
+     "text": "外卖",
+     "c": 3,
+     "reason": "kept",
+     "wanxiang_key": "wài mài"
+    },
+    {
+     "key": "wan3 an1",
+     "text": "晚安",
+     "c": -1,
+     "reason": "deleted",
+     "wanxiang_key": null
+    },
+    {
+     "key": "wo3 men5",
+     "text": "我们",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": "wǒ men"
+    },
+    {
+     "key": "wo3 zai4 lu4 shang4 ma3 shang4 dao4",
+     "text": "我在路上马上到",
+     "c": 1,
+     "reason": "one-off-long",
+     "wanxiang_key": null
+    },
+    {
+     "key": "xia4 ban1",
+     "text": "下班",
+     "c": 4,
+     "reason": "kept",
+     "wanxiang_key": "xià bān"
+    },
+    {
+     "key": "yin1 yue4",
+     "text": "音乐",
+     "c": 3,
+     "reason": "kept",
+     "wanxiang_key": "yīn yuè"
+    },
+    {
+     "key": "zhang3 da4",
+     "text": "长大",
+     "c": 15,
+     "reason": "kept",
+     "wanxiang_key": "zhǎng dà"
+    },
+    {
+     "key": "zhou1 mo4 yi4 qi3 chi1 fan4",
+     "text": "周末一起吃饭",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "zi4",
+     "text": "",
+     "c": 2,
+     "reason": "glyph-refused",
+     "wanxiang_key": null
+    }
+   ]
+  },
+  "snapshots/wanxiang-pro.userdb.txt": {
+   "kind": "snapshot",
+   "db_name": "wanxiang_pro",
+   "family": "wanxiang-pro",
+   "destination": "wanxiang",
+   "tick": 30877,
+   "user_id": "e4a9d7c3-1b26-4f50-8e3d-6a0c9b2f7d48",
+   "rows": 32,
+   "counts": {
+    "kept": 24,
+    "deleted": 2,
+    "one-off-long": 2,
+    "glyph-refused": 2,
+    "unlaid-out": 2
+   },
+   "rows_detail": [
+    {
+     "key": "běi;bg jīng;ua",
+     "text": "北京",
+     "c": -3,
+     "reason": "deleted",
+     "wanxiang_key": null
+    },
+    {
+     "key": "chī;su fàn;pr",
+     "text": "吃饭",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": "chī fàn"
+    },
+    {
+     "key": "dài;ok mǎ;jp",
+     "text": "代码",
+     "c": 15,
+     "reason": "kept",
+     "wanxiang_key": "dài mǎ"
+    },
+    {
+     "key": "dì;hh tiě;nt zhàn;pq",
+     "text": "地铁站",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": "dì tiě zhàn"
+    },
+    {
+     "key": "huì;nf yì;ti shì;nb",
+     "text": "会议室",
+     "c": 4,
+     "reason": "kept",
+     "wanxiang_key": "huì yì shì"
+    },
+    {
+     "key": "hǎo;oz de;ii",
+     "text": "好的",
+     "c": 2,
+     "reason": "kept",
+     "wanxiang_key": "hǎo de"
+    },
+    {
+     "key": "jīn;tt tiān;vk",
+     "text": "今天",
+     "c": 2,
+     "reason": "kept",
+     "wanxiang_key": "jīn tiān"
+    },
+    {
+     "key": "jīn;tt tiān;vk xià;tl wǔ;jw sān;in diǎn;in kāi;fa huì;nf",
+     "text": "今天下午三点开会",
+     "c": 1,
+     "reason": "one-off-long",
+     "wanxiang_key": null
+    },
+    {
+     "key": "kuài;os dx;fx",
+     "text": "快递",
+     "c": 3,
+     "reason": "unlaid-out",
+     "wanxiang_key": null
+    },
+    {
+     "key": "kā;gt fēi;gb",
+     "text": "咖啡",
+     "c": 37,
+     "reason": "kept",
+     "wanxiang_key": "kā fēi"
+    },
+    {
+     "key": "kāi;fa huì;nf",
+     "text": "开会",
+     "c": -1,
+     "reason": "deleted",
+     "wanxiang_key": null
+    },
+    {
+     "key": "lǚ;tx xíng;yr",
+     "text": "旅行",
+     "c": 2,
+     "reason": "kept",
+     "wanxiang_key": "lǚ xíng"
+    },
+    {
+     "key": "lǜ;cx sè;rc",
+     "text": "绿色",
+     "c": 2,
+     "reason": "kept",
+     "wanxiang_key": "lǜ sè"
+    },
+    {
+     "key": "má;xv fan;ms",
+     "text": "电脑",
+     "c": 2,
+     "reason": "unlaid-out",
+     "wanxiang_key": null
+    },
+    {
+     "key": "míng;ld tiān;vk zǎo;xr shàng;ln bā;ss diǎn;in jiàn;vp",
+     "text": "明天早上八点见",
+     "c": 3,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "nǐ;er hǎo;oz",
+     "text": "你好",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": "nǐ hǎo"
+    },
+    {
+     "key": "nǚ;ky er;ef",
+     "text": "女儿",
+     "c": 6,
+     "reason": "kept",
+     "wanxiang_key": "nǚ er"
+    },
+    {
+     "key": "péng;zm you;jq",
+     "text": "朋友",
+     "c": 6,
+     "reason": "kept",
+     "wanxiang_key": "péng you"
+    },
+    {
+     "key": "shuì;sb jiào;px",
+     "text": "睡觉",
+     "c": 4,
+     "reason": "kept",
+     "wanxiang_key": "shuì jiào"
+    },
+    {
+     "key": "shēng;pq pì;dj",
+     "text": "生",
+     "c": 4,
+     "reason": "glyph-refused",
+     "wanxiang_key": null
+    },
+    {
+     "key": "shēng;pq rì;dh kuài;os lè;bf",
+     "text": "生日快乐",
+     "c": 2,
+     "reason": "kept",
+     "wanxiang_key": "shēng rì kuài lè"
+    },
+    {
+     "key": "tiān;vk qì;cq",
+     "text": "天气",
+     "c": 3,
+     "reason": "kept",
+     "wanxiang_key": "tiān qì"
+    },
+    {
+     "key": "wǎn;zx ān;pj",
+     "text": "晚安",
+     "c": 15,
+     "reason": "kept",
+     "wanxiang_key": "wǎn ān"
+    },
+    {
+     "key": "wǒ;bl zài;sm lù;jr shàng;ln mǎ;gq shàng;ln dào;zh",
+     "text": "我在路上马上到",
+     "c": 1,
+     "reason": "one-off-long",
+     "wanxiang_key": null
+    },
+    {
+     "key": "xiàng;vw mù;zi",
+     "text": "项目",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": "xiàng mù"
+    },
+    {
+     "key": "xiè;ig xie;ig",
+     "text": "谢谢",
+     "c": 15,
+     "reason": "kept",
+     "wanxiang_key": "xiè xie"
+    },
+    {
+     "key": "xué;ib xí;em",
+     "text": "学习",
+     "c": 2,
+     "reason": "kept",
+     "wanxiang_key": "xué xí"
+    },
+    {
+     "key": "yín;zz háng;yr",
+     "text": "银行",
+     "c": 2,
+     "reason": "kept",
+     "wanxiang_key": "yín háng"
+    },
+    {
+     "key": "zhōng;jz guó;bi",
+     "text": "中国",
+     "c": 4,
+     "reason": "kept",
+     "wanxiang_key": "zhōng guó"
+    },
+    {
+     "key": "zhōu;oh mò;zl yì;dl qǐ;lk chī;su fàn;pr",
+     "text": "周末一起吃饭",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "zì;mg",
+     "text": "",
+     "c": 2,
+     "reason": "glyph-refused",
+     "wanxiang_key": null
+    },
+    {
+     "key": "zǎo;xr shàng;ln hǎo;oz",
+     "text": "早上好",
+     "c": 2,
+     "reason": "kept",
+     "wanxiang_key": "zǎo shàng hǎo"
+    }
+   ]
+  },
+  "snapshots/wubi86.userdb.txt": {
+   "kind": "snapshot",
+   "db_name": "wubi86",
+   "family": "shape",
+   "destination": "user-table:wubi86",
+   "tick": 6620,
+   "user_id": "e4a9d7c3-1b26-4f50-8e3d-6a0c9b2f7d48",
+   "rows": 15,
+   "counts": {
+    "kept": 12,
+    "deleted": 1,
+    "one-off-long": 1,
+    "glyph-refused": 1,
+    "unlaid-out": 0
+   },
+   "rows_detail": [
+    {
+     "key": "cis",
+     "text": "",
+     "c": 2,
+     "reason": "glyph-refused",
+     "wanxiang_key": null
+    },
+    {
+     "key": "dua",
+     "text": "好的",
+     "c": -2,
+     "reason": "deleted",
+     "wanxiang_key": null
+    },
+    {
+     "key": "fjm",
+     "text": "代码",
+     "c": 5,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "juvd",
+     "text": "地铁站",
+     "c": 5,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "kmvd",
+     "text": "今天下午三点开会",
+     "c": 1,
+     "reason": "one-off-long",
+     "wanxiang_key": null
+    },
+    {
+     "key": "kwd",
+     "text": "绿色",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "mhq",
+     "text": "中国",
+     "c": 5,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "ovt",
+     "text": "电脑",
+     "c": 2,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "pty",
+     "text": "女儿",
+     "c": 5,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "qcb",
+     "text": "周末",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "sco",
+     "text": "项目",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "ssv",
+     "text": "我们",
+     "c": 2,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "ysj",
+     "text": "银行",
+     "c": 5,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "ytf",
+     "text": "开会",
+     "c": 2,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "ywvm",
+     "text": "早上好",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": null
+    }
+   ]
+  },
+  "snapshots/melt-eng.userdb.txt": {
+   "kind": "snapshot",
+   "db_name": "melt_eng",
+   "family": "english",
+   "destination": "english",
+   "tick": 2214,
+   "user_id": "7c1e0b52-4f3a-4d8e-9a61-2b5d8c0f3e17",
+   "rows": 12,
+   "counts": {
+    "kept": 11,
+    "deleted": 1,
+    "one-off-long": 0,
+    "glyph-refused": 0,
+    "unlaid-out": 0
+   },
+   "rows_detail": [
+    {
+     "key": "coffee",
+     "text": "coffee",
+     "c": 2,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "deadline",
+     "text": "deadline",
+     "c": 8,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "github",
+     "text": "GitHub",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "hello",
+     "text": "hello",
+     "c": 2,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "iphone",
+     "text": "iPhone",
+     "c": 2,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "meeting",
+     "text": "meeting",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "okay",
+     "text": "okay",
+     "c": 8,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "rerime",
+     "text": "rerime",
+     "c": -1,
+     "reason": "deleted",
+     "wanxiang_key": null
+    },
+    {
+     "key": "schedule",
+     "text": "schedule",
+     "c": 8,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "thanks",
+     "text": "thanks",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "tomorrow",
+     "text": "tomorrow",
+     "c": 1,
+     "reason": "kept",
+     "wanxiang_key": null
+    },
+    {
+     "key": "weekend",
+     "text": "weekend",
+     "c": 3,
+     "reason": "kept",
+     "wanxiang_key": null
+    }
+   ]
+  },
+  "snapshots/rime-ice-export.txt": {
+   "kind": "not-a-snapshot",
+   "note": "rime_dict_manager --export output: userdb header, but rows are text, code, weight; no row is a snapshot row, so the file is skipped and counted",
+   "rows": 6
+  },
+  "sync-two-installations.zip": {
+   "kind": "sync-zip",
+   "installations": [
+    "7c1e0b52-4f3a-4d8e-9a61-2b5d8c0f3e17",
+    "e4a9d7c3-1b26-4f50-8e3d-6a0c9b2f7d48"
+   ],
+   "snapshot_rows": 155,
+   "members": {
+    "sync/7c1e0b52-4f3a-4d8e-9a61-2b5d8c0f3e17/installation.yaml": "installation",
+    "sync/7c1e0b52-4f3a-4d8e-9a61-2b5d8c0f3e17/rime_ice.userdb.txt": "snapshot:snapshots/rime-ice.userdb.txt",
+    "sync/7c1e0b52-4f3a-4d8e-9a61-2b5d8c0f3e17/melt_eng.userdb.txt": "snapshot:snapshots/melt-eng.userdb.txt",
+    "sync/7c1e0b52-4f3a-4d8e-9a61-2b5d8c0f3e17/custom_phrase.txt": "phrases",
+    "sync/7c1e0b52-4f3a-4d8e-9a61-2b5d8c0f3e17/default.custom.yaml": "patch",
+    "sync/7c1e0b52-4f3a-4d8e-9a61-2b5d8c0f3e17/rime_ice.custom.yaml": "patch",
+    "sync/7c1e0b52-4f3a-4d8e-9a61-2b5d8c0f3e17/weasel.custom.yaml": "front-end (not carried)",
+    "sync/e4a9d7c3-1b26-4f50-8e3d-6a0c9b2f7d48/installation.yaml": "installation",
+    "sync/e4a9d7c3-1b26-4f50-8e3d-6a0c9b2f7d48/luna_pinyin.userdb.txt": "snapshot:snapshots/luna-pinyin.userdb.txt",
+    "sync/e4a9d7c3-1b26-4f50-8e3d-6a0c9b2f7d48/terra_pinyin.userdb.txt": "snapshot:snapshots/terra-pinyin.userdb.txt",
+    "sync/e4a9d7c3-1b26-4f50-8e3d-6a0c9b2f7d48/wanxiang_pro.userdb.txt": "snapshot:snapshots/wanxiang-pro.userdb.txt",
+    "sync/e4a9d7c3-1b26-4f50-8e3d-6a0c9b2f7d48/wubi86.userdb.txt": "snapshot:snapshots/wubi86.userdb.txt",
+    "sync/e4a9d7c3-1b26-4f50-8e3d-6a0c9b2f7d48/default.custom.yaml": "patch",
+    "sync/e4a9d7c3-1b26-4f50-8e3d-6a0c9b2f7d48/luna_pinyin.custom.yaml": "patch",
+    "sync/e4a9d7c3-1b26-4f50-8e3d-6a0c9b2f7d48/squirrel.custom.yaml": "front-end (not carried)",
+    "sync/.DS_Store": "ignored",
+    "__MACOSX/sync/._.DS_Store": "ignored"
+   },
+   "note": "each snapshot member has the same bytes as the standalone fixture it names; 你好-like words appear in several installations with different values (the merge takes the larger, never the sum)"
+  },
+  "habits-sample.rerimehabits": {
+   "kind": "habits",
+   "format_version": 1,
+   "installations": [
+    "7c1e0b52-4f3a-4d8e-9a61-2b5d8c0f3e17"
+   ],
+   "manifest": "manifests/sample.json",
+   "payload": {
+    "userdb/rime_ice.userdb.txt": {
+     "role": "userdb",
+     "origin": null,
+     "rows": 32
+    },
+    "userdb/melt_eng.userdb.txt": {
+     "role": "userdb",
+     "origin": null,
+     "rows": 12
+    },
+    "phrases/custom_phrase.txt": {
+     "role": "phrases",
+     "origin": "user"
+    },
+    "dicts/my_words.dict.yaml": {
+     "role": "dictionary",
+     "origin": "user"
+    },
+    "dicts/industry_terms.dict.yaml": {
+     "role": "dictionary",
+     "origin": "unrecognised"
+    }
+   },
+   "phrases": 6,
+   "dictionary_entries": {
+    "my_words": 3,
+    "industry_terms": 12
+   },
+   "settings": {
+    "xiaohe": true,
+    "fuzzy_pairs": [
+     [
+      "z",
+      "zh"
+     ],
+     [
+      "c",
+      "ch"
+     ],
+     [
+      "s",
+      "sh"
+     ],
+     [
+      "an",
+      "ang"
+     ],
+     [
+      "en",
+      "eng"
+     ]
+    ],
+    "traditional": false
+   }
+  },
+  "habits-future-version.rerimehabits": {
+   "kind": "habits",
+   "format_version": 2,
+   "refused": "unknown format_version; nothing is read past the manifest"
+  },
+  "manifests/invalid-format-version-2.json": {
+   "kind": "manifest",
+   "valid": false
+  },
+  "manifests/invalid-missing-sha256.json": {
+   "kind": "manifest",
+   "valid": false
+  },
+  "manifests/invalid-path-escape.json": {
+   "kind": "manifest",
+   "valid": false
+  },
+  "manifests/invalid-dictionary-without-origin.json": {
+   "kind": "manifest",
+   "valid": false
+  },
+  "manifests/invalid-userdb-with-origin.json": {
+   "kind": "manifest",
+   "valid": false
+  },
+  "manifests/invalid-unknown-field.json": {
+   "kind": "manifest",
+   "valid": false
+  },
+  "manifests/invalid-front-end.json": {
+   "kind": "manifest",
+   "valid": false
+  },
+  "manifests/invalid-file-too-large.json": {
+   "kind": "manifest",
+   "valid": false
+  },
+  "manifests/sample.json": {
+   "kind": "manifest",
+   "valid": true
+  }
+ }
+}

@@ -1,0 +1,38 @@
+# Rime user dictionary
+#@/db_name	rime_ice
+#@/db_type	userdb
+#@/rime_version	1.11.2
+#@/tick	48210
+#@/user_id	7c1e0b52-4f3a-4d8e-9a61-2b5d8c0f3e17
+bei jing 	北京	c=37 d=11.1491 t=45301
+dai ma 	代码	c=2 d=0.9378 t=41022
+di tie zhan 	地铁站	c=3 d=1.1032 t=44696
+dian nao 	电脑	c=4 d=1.3132 t=38430
+hao de 	好的	c=1 d=0.3699 t=26508
+he he 	呵呵	c=1 d=0.5882 t=29775
+hui yi shi 	会议室	c=1 d=0.2196 t=44894
+jin tian xia wu san dian kai hui 	今天下午三点开会	c=1 d=0.5871 t=46482
+ka fei 	咖啡	c=9 d=3.0121 t=32591
+kai hui 	开会	c=9 d=4.4199 t=42308
+kuai di 	快递	c=-3 d=1.8037 t=41903
+kuai dx 	快递	c=3 d=1.5465 t=46260
+lv se 	绿色	c=2 d=0.8971 t=31291
+lv xing 	旅行	c=3 d=2.7151 t=37920
+lve wei 	略微	c=6 d=1.7786 t=46827
+ma fan 	电脑	c=2 d=1.1434 t=33904
+ming tian zao shang ba dian jian 	明天早上八点见	c=3 d=1.6207 t=47536
+peng you 	朋友	c=37 d=11.4088 t=42134
+sheng pi 	生	c=4 d=2.5699 t=25043
+sheng ri kuai le 	生日快乐	c=1 d=0.6142 t=36917
+shu ru fa 	输入法	c=6 d=2.0908 t=37182
+shui jiao 	睡觉	c=1 d=0.4982 t=37290
+tian qi 	天气	c=1 d=0.6888 t=31634
+wan an 	晚安	c=1 d=0.9112 t=26429
+wo men 	我们	c=2 d=1.9202 t=32244
+wo zai lu shang ma shang dao 	我在路上马上到	c=1 d=0.7045 t=34394
+xia ban 	下班	c=9 d=6.698 t=32942
+yin hang 	银行	c=-1 d=0.6028 t=44930
+yin yue 	音乐	c=4 d=3.1308 t=39405
+zao shang hao 	早上好	c=1 d=0.2033 t=47682
+zhou mo yi qi chi fan 	周末一起吃饭	c=1 d=0.7791 t=30068
+zi 		c=2 d=1.9622 t=38764

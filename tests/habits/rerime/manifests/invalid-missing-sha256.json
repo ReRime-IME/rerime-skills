@@ -1,0 +1,180 @@
+{
+  "format": "rerime-habits",
+  "format_version": 1,
+  "producer": {
+    "name": "rerime-habits",
+    "version": "1.0.0"
+  },
+  "created": "2026-11-28T09:00:00Z",
+  "installations": [
+    {
+      "installation_id": "7c1e0b52-4f3a-4d8e-9a61-2b5d8c0f3e17",
+      "front_end": "weasel",
+      "distribution": {
+        "name": "小狼毫",
+        "code_name": "Weasel",
+        "version": "0.16.3"
+      },
+      "rime_version": "1.11.2",
+      "synced_at": "2026-11-28T08:59:30Z",
+      "schemas": [
+        {
+          "schema_id": "rime_ice",
+          "name": "雾凇拼音",
+          "translators": [
+            {
+              "type": "script_translator",
+              "dictionary": "rime_ice",
+              "user_dictionary": "rime_ice"
+            },
+            {
+              "type": "table_translator",
+              "dictionary": "melt_eng",
+              "user_dictionary": "melt_eng"
+            },
+            {
+              "type": "table_translator",
+              "dictionary": "my_words",
+              "user_dictionary": null
+            },
+            {
+              "type": "table_translator",
+              "dictionary": "industry_terms",
+              "user_dictionary": null
+            }
+          ],
+          "phrase_tables": [
+            "custom_phrase"
+          ],
+          "speller": {
+            "kind": "full-pinyin",
+            "double_pinyin": null,
+            "fuzzy_pairs": [
+              [
+                "z",
+                "zh"
+              ],
+              [
+                "c",
+                "ch"
+              ],
+              [
+                "s",
+                "sh"
+              ],
+              [
+                "an",
+                "ang"
+              ],
+              [
+                "en",
+                "eng"
+              ]
+            ]
+          },
+          "traditional": false
+        },
+        {
+          "schema_id": "double_pinyin_flypy",
+          "name": "小鹤双拼",
+          "translators": [
+            {
+              "type": "script_translator",
+              "dictionary": "rime_ice",
+              "user_dictionary": "rime_ice"
+            },
+            {
+              "type": "table_translator",
+              "dictionary": "melt_eng",
+              "user_dictionary": "melt_eng"
+            },
+            {
+              "type": "table_translator",
+              "dictionary": "my_words",
+              "user_dictionary": null
+            },
+            {
+              "type": "table_translator",
+              "dictionary": "industry_terms",
+              "user_dictionary": null
+            }
+          ],
+          "phrase_tables": [
+            "custom_phrase"
+          ],
+          "speller": {
+            "kind": "double-pinyin",
+            "double_pinyin": "xiaohe",
+            "fuzzy_pairs": [
+              [
+                "z",
+                "zh"
+              ],
+              [
+                "c",
+                "ch"
+              ],
+              [
+                "s",
+                "sh"
+              ],
+              [
+                "an",
+                "ang"
+              ],
+              [
+                "en",
+                "eng"
+              ]
+            ]
+          },
+          "traditional": false
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "userdb/rime_ice.userdb.txt",
+      "role": "userdb",
+      "installation_id": "7c1e0b52-4f3a-4d8e-9a61-2b5d8c0f3e17",
+      "name": "rime_ice",
+      "size": 1511
+    },
+    {
+      "path": "userdb/melt_eng.userdb.txt",
+      "role": "userdb",
+      "installation_id": "7c1e0b52-4f3a-4d8e-9a61-2b5d8c0f3e17",
+      "name": "melt_eng",
+      "size": 572,
+      "sha256": "56f0f76a9c45da68c5ccb1be809cffd88272a06ca62120c4bcd1125818d99d51"
+    },
+    {
+      "path": "phrases/custom_phrase.txt",
+      "role": "phrases",
+      "installation_id": "7c1e0b52-4f3a-4d8e-9a61-2b5d8c0f3e17",
+      "name": "custom_phrase",
+      "size": 250,
+      "sha256": "5f4595e7f832724758dcd8fbc08046710202c6e497d9cd61db0fc388fb34c694",
+      "origin": "user"
+    },
+    {
+      "path": "dicts/my_words.dict.yaml",
+      "role": "dictionary",
+      "installation_id": "7c1e0b52-4f3a-4d8e-9a61-2b5d8c0f3e17",
+      "name": "my_words",
+      "size": 191,
+      "sha256": "25019e34f657700b9c80469b03091de7844cc96fada6b804edc09e10df7adf66",
+      "origin": "user"
+    },
+    {
+      "path": "dicts/industry_terms.dict.yaml",
+      "role": "dictionary",
+      "installation_id": "7c1e0b52-4f3a-4d8e-9a61-2b5d8c0f3e17",
+      "name": "industry_terms",
+      "size": 401,
+      "sha256": "3705379d4259e690e2f34a75887512694c87fc530c81bea68e312ecf6ac64815",
+      "origin": "unrecognised"
+    }
+  ]
+}

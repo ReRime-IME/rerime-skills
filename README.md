@@ -118,6 +118,46 @@ the comparison again with the App's source.
 
 Your files stay on your devices. The skill converts only what you give it.
 
+## rerime-habits — 把电脑上 Rime 的输入习惯带到 ReRime
+
+Your agent runs your desktop Rime's own sync (小狼毫 Weasel, 鼠须管 Squirrel, fcitx5-rime or
+ibus-rime), then packs your learned words, your own phrase tables and dictionaries and your
+schema settings (小鹤双拼, fuzzy pairs, 繁体) into one file, `输入习惯.rerimehabits`, on your
+desktop. Send it to your iPhone and open it with ReRime: it shows what it will bring before
+it writes anything. Public dictionaries (rime-ice, Wanxiang, Luna and the other official Rime
+packages) stay out; ReRime has its own.
+
+### Claude Code
+
+```
+/plugin marketplace add ReRime-IME/rerime-skills
+/plugin install rerime-habits@rerime-skills
+```
+
+Then ask, for example: “把我电脑上鼠须管的输入习惯导到 ReRime”.
+
+### Other agents
+
+Copy `plugins/rerime-habits/skills/rerime-habits` into your agent's skills folder (for
+example `~/.codex/skills/`), or run its script yourself:
+
+```bash
+python3 plugins/rerime-habits/skills/rerime-habits/scripts/make_habits.py
+```
+
+It needs Python 3.8 or later and nothing else, prints counts only and never shows a word
+you typed. When the front end must sync from its own menu (fcitx5 and ibus while they
+run, or Squirrel when it is not running), it says which menu item to use; run it again with
+`--no-sync` afterwards.
+
+The file format is version 1 of ReRime's habits file. `tests/habits/` holds a copy of its
+JSON Schema and the App's synthetic fixtures, made by
+`python3 tests/habits/copy_from_rerime.py /path/to/re_rime`; the tests check the script's
+output against them on synthetic Rime folders of all four front ends. The list of public
+dictionaries is rebuilt from the projects' releases with
+`GITHUB_TOKEN=… python3 tools/update_public_dictionaries.py` (file names, sizes and hashes
+only).
+
 ## License
 
 Apache-2.0
