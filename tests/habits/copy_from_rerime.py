@@ -5,7 +5,7 @@
     python3 tests/habits/copy_from_rerime.py /path/to/re_rime --check   # compare only
 
 The format of `*.rerimehabits` is owned by the ReRime App repository (format note
-docs/architecture/rerime-habits-format.md, IME-805). Its JSON Schema and the synthetic
+docs/architecture/keyboard/rerime-habits-format.md, IME-805). Its JSON Schema and the synthetic
 fixtures (testdata/desktop-habits/, made by scripts/desktop-habits/make_fixtures.py, no
 real dictionary text) are copied here so that tests/test_habits.py can check the Skill's
 output against them without the App repository. SOURCE.json records the App commit and
@@ -29,7 +29,7 @@ COPIES = HERE / "rerime"
 SOURCE = HERE / "SOURCE.json"
 # App path -> path under tests/habits/rerime/
 FILES = {
-    "docs/architecture/rerime-habits-manifest-v1.schema.json": "rerime-habits-manifest-v1.schema.json",
+    "docs/architecture/keyboard/rerime-habits-manifest-v1.schema.json": "rerime-habits-manifest-v1.schema.json",
     "testdata/desktop-habits/expected.json": "expected.json",
     "testdata/desktop-habits/habits-sample.rerimehabits": "habits-sample.rerimehabits",
     "testdata/desktop-habits/habits-future-version.rerimehabits": "habits-future-version.rerimehabits",
