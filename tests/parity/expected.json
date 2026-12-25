@@ -1655,9 +1655,9 @@
 "skipped": {},
 "skippedLines": {},
 "suggestedName": "table",
-"suggestsEntries": false,
+"suggestsEntries": true,
 "tables": [],
-"tooLargeForEntries": true
+"tooLargeForEntries": false
 },
 "large-rows-at-cap": {
 "analysis": {
@@ -13268,7 +13268,7 @@
 "skipped": {},
 "skippedLines": {},
 "suggestedName": "words",
-"suggestsEntries": false,
+"suggestsEntries": true,
 "tables": [
 {
 "declaredBytes": 96000,
@@ -13280,7 +13280,7 @@
 "suggestedName": "words"
 }
 ],
-"tooLargeForEntries": true
+"tooLargeForEntries": false
 },
 "zip-gbk-name": {
 "door": {
@@ -13864,7 +13864,7 @@
 "skipped": {},
 "skippedLines": {},
 "suggestedName": "words",
-"suggestsEntries": false,
+"suggestsEntries": true,
 "tables": [
 {
 "declaredBytes": 108000,
@@ -13876,7 +13876,7 @@
 "suggestedName": "words"
 }
 ],
-"tooLargeForEntries": true
+"tooLargeForEntries": false
 },
 "zip-member-over-cap": {
 "door": {
@@ -15455,7 +15455,7 @@
 "skipped": {},
 "skippedLines": {},
 "suggestedName": "words",
-"suggestsEntries": false,
+"suggestsEntries": true,
 "tables": [
 {
 "declaredBytes": 168002,
@@ -15467,7 +15467,7 @@
 "suggestedName": "words"
 }
 ],
-"tooLargeForEntries": true
+"tooLargeForEntries": false
 },
 "zip-utf16-unmarked-member-longer-than-head": {
 "analysis": null,
