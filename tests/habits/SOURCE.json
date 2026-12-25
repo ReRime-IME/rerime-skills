@@ -1,6 +1,6 @@
 {
  "repository": "ReRime-IME/re_rime",
- "commit": "14ea1cd1425154ca4cc4c5dd01c527d4f66c8838",
+ "commit": "810c0a04c6b56823cd19acc0dc7f826de066b382",
  "note": "Copied by tests/habits/copy_from_rerime.py; do not edit by hand.",
  "files": {
   "expected.json": "11e30e3161c801dd8ffc557ef42d16e13db13995d66e708fa759c18d63558868",
@@ -15,7 +15,7 @@
   "manifests/invalid-unknown-field.json": "97e763eb94137ab1f3799fcccba7318094c7920d3aba29ecc4dccdb42d3f65b9",
   "manifests/invalid-userdb-with-origin.json": "c0b9ead1a1c6a8f06c47d5cfaf08dc0e8fdb5c40045cd7e39bdb318f6f75f2b6",
   "manifests/sample.json": "5f4f971790b8714c1dc91c23255abceae8d982554d76dae3b554379467fbb845",
-  "rerime-habits-manifest-v1.schema.json": "1145cf9fa08dbe3fdc1a5c24c107823bb2bcff3bcd994bdbd058bd7ab43143d8",
+  "rerime-habits-manifest-v1.schema.json": "d0c82459df49f8395e754b1dfc02d052867bc95c91ef7c44bc4ecdb54377c7de",
   "snapshots/luna-pinyin.userdb.txt": "5dd3c95eae870dafb57846fa700d97eca34b50cc7dc3892f62029e22e3d696a4",
   "snapshots/melt-eng.userdb.txt": "56f0f76a9c45da68c5ccb1be809cffd88272a06ca62120c4bcd1125818d99d51",
   "snapshots/rime-ice-export.txt": "caf8075f2572f359271b8700cb58b7a1871629b9e697fef658112d5fd0c527fa",

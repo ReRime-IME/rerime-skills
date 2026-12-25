@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://rerime.com/schemas/rerime-habits/manifest-v1.schema.json",
   "title": "ReRime habits file manifest, format version 1",
-  "description": "manifest.json, the first member of a *.rerimehabits ZIP (ADR 0036 decision 2). Format note: docs/architecture/rerime-habits-format.md. The schema is closed: a new field or value is a new format_version.",
+  "description": "manifest.json, the first member of a *.rerimehabits ZIP (ADR 0036 decision 2). Format note: docs/architecture/keyboard/rerime-habits-format.md. The schema is closed: a new field or value is a new format_version.",
   "type": "object",
   "required": ["format", "format_version", "producer", "created", "installations", "files"],
   "additionalProperties": false,
