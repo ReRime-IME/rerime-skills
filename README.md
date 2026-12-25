@@ -36,7 +36,7 @@ UTF-8, no header, `phrase<TAB>pinyin<TAB>frequency` per line, for example
   with `#` (ReRime reads such lines as comments);
 - pinyin is 1–96 lowercase letters;
 - frequency is an integer from 1 to 1,000,000;
-- a file is at most 2 MiB and 10,000 entries.
+- a file is at most 4 MiB and 50,000 entries (2 MiB and 10,000 before ReRime 1.5.0).
 
 Check a file before sending it:
 

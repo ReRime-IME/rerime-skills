@@ -4,17 +4,16 @@
 Mirrors ReRime's import rules, a little stricter: UTF-8 without a byte order mark,
 no header, phrase<TAB>pinyin<TAB>frequency, phrase 1-80 characters without control
 or format characters and not starting with "#" (ReRime skips those lines as
-comments), pinyin 1-96 lowercase a-z letters, frequency 1-1000000, at most 2 MiB
-and 10,000 entries. Prints problems by line number and exits 1 on any.
+comments), pinyin 1-96 lowercase a-z letters, frequency 1-1000000, at most 4 MiB
+and 50,000 entries (ReRime 1.5.0 or later). Prints problems by line number and exits 1 on any.
 """
 import re
 import sys
 import unicodedata
 from pathlib import Path
 
-MAX_BYTES = 2 * 1024 * 1024
-MAX_ENTRIES = 10_000
-MAX_LINES = MAX_ENTRIES + 500
+MAX_BYTES = 4 * 1024 * 1024
+MAX_ENTRIES = 50_000
 PINYIN = re.compile(r"[a-z]{1,96}")
 FREQUENCY = re.compile(r"[0-9]{1,7}")
 # Cc and Cf match what ReRime rejects; Zl and Zp are line breaks inside a phrase.
@@ -29,7 +28,7 @@ def main(path: str) -> int:
     data = file.read_bytes()
     problems = []
     if len(data) > MAX_BYTES:
-        problems.append(f"file is {len(data)} bytes; the limit is {MAX_BYTES} (2 MiB)")
+        problems.append(f"file is {len(data)} bytes; the limit is {MAX_BYTES} (4 MiB)")
     if data.startswith(b"\xef\xbb\xbf"):
         problems.append("remove the UTF-8 byte order mark")
         data = data[3:]
@@ -40,8 +39,6 @@ def main(path: str) -> int:
         return 1
     # ReRime splits on CR, LF and CRLF only.
     lines = text.replace("\r\n", "\n").replace("\r", "\n").split("\n")
-    if len(lines) > MAX_LINES:
-        problems.append(f"{len(lines)} lines; ReRime reads at most {MAX_LINES}")
     seen, entries = set(), 0
     for number, line in enumerate(lines, start=1):
         if not line.strip():

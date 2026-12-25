@@ -44,8 +44,8 @@ phrase<TAB>pinyin<TAB>frequency
   double pinyin, abbreviations or other codes as full pinyin. For such sources see "When the
   codes are not Pinyin".
 - **frequency:** an integer from 1 to 1000000. Use 100 when the source has none.
-- **Limits:** at most 2 MiB and 10,000 entries per file. Entries already in ReRime
-  also count toward the 10,000.
+- **Limits:** at most 4 MiB and 50,000 entries per file. Entries already in ReRime
+  also count toward the 50,000. ReRime before 1.5.0 takes 2 MiB and 10,000 entries.
 
 ## When the codes are not Pinyin: a table for Add Input Scheme…
 
@@ -227,7 +227,7 @@ does not search for or download tables.
    - Deduplicate on phrase plus pinyin. The highest frequency wins; say so in the report.
    - When a polyphonic reading or a code is uncertain, put it in the report rather
      than guessing.
-3. **Check the limits.** If the output would pass 2 MiB or 10,000 entries, stop and
+3. **Check the limits.** If the output would pass 4 MiB or 50,000 entries, stop and
    ask the user what to keep. Never truncate silently.
 4. **Validate** with the checker in this skill's directory, and fix every error it
    reports:

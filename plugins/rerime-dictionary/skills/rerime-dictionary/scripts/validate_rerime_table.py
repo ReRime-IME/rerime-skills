@@ -66,9 +66,10 @@ SYLLABLE_BOUND = 3_500
 SPELLING_BOUND = 20_000
 # Share of multi-character rows that must be coded as their characters' codes.
 SYLLABLE_SHARE_PERCENT = 99
-# The personal dictionary's limits: a file within them may be offered as entries.
-ENTRY_ROWS = 10_000
-ENTRY_BYTES = 2 * 1024 * 1024
+# The personal dictionary's limits: a file within them may be offered as entries
+# (ReRime 1.5.0 or later).
+ENTRY_ROWS = 50_000
+ENTRY_BYTES = 4 * 1024 * 1024
 # Lines looked at to tell a phrase list or a configuration file from a plain table.
 SAMPLE_LINES = 2_000
 MAX_PRINTED = 50

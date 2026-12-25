@@ -67,12 +67,14 @@ door answers.
 `build_harness.sh` compiles these files of the App's `ios/ReRime/ReRime/UserTable/` folder
 as they are: `UserTableImportTypes`, `UserTableImporter`, `UserTableSourceRecognizer`,
 `UserTableRowReaders`, `UserTableRowCollector`, `UserTableTextDecoder`, `UserTableZipReader`,
-`UserTableAnalysis`, `UserTableCanonicalWriter`, and `Shared/UserTableScheme.swift`.
+`UserTableAnalysis`, `UserTableCanonicalWriter`, and `Shared/Schemes/UserTableScheme.swift`.
 
 - `UserTableDoors.swift` is compiled only up to its door rules (`UserTableDoors.route` and
   the types it uses). Its last type, `UserTableAttention`, needs the App's install state
   (`UserTableState`, `UserTableBuildStamp`) and has nothing to do with reading a file; the
   script cuts the file before it, into a temporary folder.
+- Of `Shared/Schemes/UserTableLayout.swift` only the type `UserTableOfficialRecord` is taken; the
+  rest describes a table installed on the phone.
 - The rendered-text check (`IOSRenderedTextPolicy`: can this iPhone draw the character) is
   not compiled. The harness answers "yes" for every character, as the checker must: a Mac
   cannot say what an iPhone's fonts hold. Rows ReRime skips for that reason
