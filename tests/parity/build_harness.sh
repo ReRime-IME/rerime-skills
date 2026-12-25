@@ -25,6 +25,6 @@ swiftc -O -o "$output" \
   "$core/UserTableZipReader.swift" \
   "$core/UserTableAnalysis.swift" \
   "$core/UserTableCanonicalWriter.swift" \
-  "$app/ios/ReRime/Shared/UserTableScheme.swift" \
+  "$app/ios/ReRime/Shared/Schemes/UserTableScheme.swift" \
   "$work/UserTableDoorsRules.swift"
 echo "built $output"
